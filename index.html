@@ -12,11 +12,10 @@
     <aside class="stage-info" aria-label="About this prototype">
       <p class="stage-kicker">Philippine Lending Marketplace</p>
       <h1>Mobile prototype — SAMPLE demo</h1>
-      <p>Phone-framed, simulated screens built to Mobile-Prototype-Brief v1.0 (approved 2026-12-06). No real accounts, no real money, no production pricing. Every rate, fee and amount is a labeled SAMPLE placeholder.</p>
+      <p>Phone-framed, simulated borrower screens. This is a borrower-focused demo: no real accounts, no real money, no production pricing. Every rate, fee and amount is a labeled SAMPLE placeholder.</p>
       <ul class="stage-list">
         <li><strong>Try borrower:</strong> register → OTP code <span class="code">123456</span> → apply for a cash loan or pick an item.</li>
-        <li><strong>Try lender:</strong> register as lender → browse listings → fund one.</li>
-        <li>Dead-ends are shown on purpose: expired offer, rejected document, fully-funded listing, wrong OTP.</li>
+        <li>Dead-ends are shown on purpose: expired offer, rejected document, out-of-stock item, wrong OTP.</li>
       </ul>
       <button type="button" class="btn-ghost-light" id="reset-demo" style="width:auto">Reset demo</button>
       <p class="stage-note">Resize to phone width (360px) — the frame fills the screen and everything stays usable.</p>
@@ -38,6 +37,7 @@
       </div>
     </div>
   </div>
+  <script src="../shared/demo-store.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
